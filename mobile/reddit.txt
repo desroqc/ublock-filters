@@ -1,0 +1,12 @@
+! Remove "install app" popup - 2026-08-01
+www.reddit.com###app-upsell-blocking-bottom-sheet-seo
+
+! Fix scrolling bug when removing the popup - 2026-08-01
+www.reddit.com##body,html:style(overflow: auto !important)
+
+! Remove "install app" banner - 2026-08-01
+! https://www.reddit.com/r/help/comments/1sudaup/comment/oibon30/?sort=new
+www.reddit.com##.rpl-bottom-sheet
+www.reddit.com##+js(remove-class, rpl-scroll-lock, body, stay)
+www.reddit.com##+js(remove-class, scroll-is-blocked, body, stay)
+www.reddit.com##+js(prevent-addEventListener, touchmove)
